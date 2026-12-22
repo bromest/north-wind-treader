@@ -10,6 +10,6 @@ import java.math.BigDecimal;
 @Repository
 public interface ProductRespository extends JpaRepository<Product, Long>  {
     List<Product> findByCategoryId(String category);
-    List<Product> findByUnitPriceBetween(BigDecimal min, BigDecimal max);
-    List<Product> findByProductName(String name);
+    List<Product> findByUnitpriceBetween(BigDecimal min, BigDecimal max);
+    List<Product> findByProductname(String name);
 }

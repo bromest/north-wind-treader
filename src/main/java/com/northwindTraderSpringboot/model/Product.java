@@ -9,7 +9,7 @@ public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long productId;
-    @Column(name ="ProductID")
+    @Column(name ="ProductName")
     private String productname;
     @Column(name = "CategoryID")
     private String categoryId;
