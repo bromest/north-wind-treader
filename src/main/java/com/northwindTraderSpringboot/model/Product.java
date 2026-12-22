@@ -3,14 +3,17 @@ package com.northwindTraderSpringboot.model;
 import jakarta.persistence.*;
 import java.math.BigDecimal;
 @Entity
+@Table(name ="products")
 public class Product {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long productId;
-    private String name;
-    private String category;
-    private BigDecimal price;
+    @Column(name ="ProductID")
+    private String productname;
+    @Column(name = "CategoryID")
+    private String categoryId;
+    private BigDecimal unitprice;
 
     public Long getProductId() {
         return productId;
@@ -20,27 +23,27 @@ public class Product {
         this.productId = productId;
     }
 
-    public String getName() {
-        return name;
+    public String getProductname() {
+        return productname;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setProductname(String productname) {
+        this.productname = productname;
     }
 
-    public String getCategory() {
-        return category;
+    public String getCategoryId() {
+        return categoryId;
     }
 
-    public void setCategory(String category) {
-        this.category = category;
+    public void setCategoryId(String categoryId) {
+        this.categoryId = categoryId;
     }
 
-    public BigDecimal getPrice() {
-        return price;
+    public BigDecimal getUnitprice() {
+        return unitprice;
     }
 
-    public void setPrice(BigDecimal price) {
-        this.price = price;
+    public void setUnitprice(BigDecimal unitprice) {
+        this.unitprice = unitprice;
     }
 }
